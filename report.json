@@ -1,0 +1,14 @@
+{
+    "per_product": {
+        "Laptop": {
+            "quantity": 3,
+            "revenue": 165000.0
+        },
+        "Mouse": {
+            "quantity": 8,
+            "revenue": 4000.0
+        }
+    },
+    "total_revenue": 169000.0,
+    "best_seller": "Laptop"
+}

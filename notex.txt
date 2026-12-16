@@ -1,0 +1,4 @@
+Line 1: Learning Python
+Line 2: file handling is easy
+Line 3: with statement
+Line 4: closes automatically

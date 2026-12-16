@@ -1,0 +1,5 @@
+Line 1 This is the Holly Place
+Line 2 This is the Holly Place Ujjain
+Line 3 This is the City of Temples
+Line 4 This is the Place famous for  of Mahakal
+append Line 5 using append function
